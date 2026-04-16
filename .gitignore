@@ -1,0 +1,27 @@
+# 🔐 SECRETS & CREDENTIALS (ความลับขั้นสูงสุด)
+# ห้ามลบบรรทัดนี้เด็ดขาด เพื่อป้องกัน .env ตัวจริงหลุดขึ้น Cloud
+.env
+auth.json
+secrets.json
+
+# 📂 RUNTIME DATA & LOGS (ผลลัพธ์จากการรัน)
+# ไม่เอาไฟล์ที่ระบบสร้างขึ้นเองขึ้น GitHub เพื่อความสะอาด
+logs/
+*.csv
+*.log
+audit_*.csv
+errors_*.log
+
+# 🐍 PYTHON SYSTEM FILES
+# ไฟล์ขยะที่ Python สร้างขึ้นมาตอนรัน
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.env.local
+
+# 🖥️ OS SPECIFIC (ไฟล์ขยะของระบบปฏิบัติการ)
+.DS_Store
+Thumbs.db
